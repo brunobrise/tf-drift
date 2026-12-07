@@ -3,9 +3,9 @@ module github.com/brunobrise/tf-drift
 go 1.24.0
 
 require (
-	github.com/charmbracelet/bubbletea v1.3.10
-	github.com/charmbracelet/lipgloss v1.1.0
-	github.com/mattn/go-isatty v0.0.23
+	github.com/charmbracelet/bubbletea v1.3.11
+	github.com/charmbracelet/lipgloss v1.1.1
+	github.com/mattn/go-isatty v0.0.24
 )
 
 require (
